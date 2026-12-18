@@ -33,3 +33,193 @@ body>header a,body header:not(.site-header) a{color:#555b63!important}
 .rules-back,.guide-link{color:#454b52!important}
 .notice,.policy-note{background:#f2f3f4!important;border:1px solid #dfe2e6!important;color:#555b63!important}
 .num,.policy-number{color:#626971!important}
+
+/* RAINWORLD — ORANGE / BLACK THEME */
+
+:root {
+    --ink: #f5f5f5;
+    --muted: #a0a0a0;
+    --line: #292929;
+    --soft: #171717;
+    --dark: #ff7900;
+}
+
+body {
+    background: #0b0b0b !important;
+    color: #f5f5f5 !important;
+}
+
+.site-header,
+header:not(.site-header) {
+    background: rgba(12, 12, 12, .96) !important;
+    border-color: #292929 !important;
+}
+
+.brand strong,
+.brand > b {
+    color: #fff !important;
+}
+
+.brand > b span {
+    color: #ff7900 !important;
+}
+
+.main-nav a {
+    color: #aaa !important;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: #ff7900 !important;
+}
+
+.announcement {
+    background: #151515;
+    color: #ff7900;
+}
+
+.primary-button,
+.auth-register,
+.buy,
+.filter.active,
+.quick button.selected,
+.total button,
+.server-connect button,
+.auth-submit {
+    background: #ff7900 !important;
+    border-color: #ff7900 !important;
+    color: #111 !important;
+}
+
+.primary-button:hover,
+.buy:hover,
+.total button:hover {
+    background: #ff941f !important;
+}
+
+.secondary-button,
+.auth-button,
+.snow-toggle {
+    background: #171717 !important;
+    border-color: #333 !important;
+    color: #fff !important;
+}
+
+.hero-copy h1 span,
+.section h2 span,
+.balance-intro h2 span {
+    color: #ff7900 !important;
+}
+
+.eyebrow,
+.eyebrow-pill,
+.hero-trust,
+.hero-description {
+    color: #aaa !important;
+}
+
+.hero-visual,
+.card,
+.features article,
+.info-links > a,
+.auth-modal {
+    background: #151515 !important;
+    border-color: #303030 !important;
+    color: #fff !important;
+}
+
+.visual-art {
+    background: linear-gradient(#252525, #171717 60%, #101010) !important;
+}
+
+.orb {
+    background: #ff7900 !important;
+    box-shadow: 0 0 90px #ff790066 !important;
+}
+
+.peak-back { background: #393939 !important; }
+.peak-mid { background: #292929 !important; }
+.peak-front { background: #202020 !important; }
+.snow-ground { background: #151515 !important; }
+
+.cardtop,
+.cost,
+.features h3,
+.info-links b {
+    color: #fff !important;
+}
+
+.art {
+    background: #202020 !important;
+}
+
+.calc,
+.calc-main,
+.total,
+.server-panel {
+    background: #151515 !important;
+    border-color: #303030 !important;
+}
+
+.big,
+.price {
+    color: #fff !important;
+}
+
+.filter,
+.quick button,
+.search-box,
+.form-field input {
+    background: #1b1b1b !important;
+    border-color: #353535 !important;
+    color: #fff !important;
+}
+
+.auth-tabs {
+    background: #202020 !important;
+}
+
+.auth-tab.active {
+    background: #ff7900 !important;
+    color: #111 !important;
+}
+
+.site-footer {
+    background: #0b0b0b;
+    border-color: #292929 !important;
+}
+
+.site-footer,
+.site-footer a,
+.site-footer small {
+    color: #aaa !important;
+}
+
+#toast {
+    background: #ff7900 !important;
+    color: #111 !important;
+}
+
+.rules-content,
+.policy-panel,
+.guide-step,
+.tool {
+    background: #151515 !important;
+    color: #eee !important;
+    border-color: #303030 !important;
+}
+
+.rules-content p,
+.rules-content li,
+.guide-step p,
+.guide-step li,
+.tool p,
+.policy-panel p,
+.policy-panel li {
+    color: #ccc !important;
+}
+
+#snowCanvas {
+    opacity: .55;
+}
+
