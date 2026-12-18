@@ -1,0 +1,173 @@
+[
+  {
+    "id": "65981",
+    "name": "D.ADMIN",
+    "subtitle": "+ 5000 рилликов",
+    "price": 400,
+    "image": "admin.svg",
+    "tag": "TOP",
+    "category": "privilege"
+  },
+  {
+    "id": "65980",
+    "name": "D.MODER",
+    "subtitle": "+ 4000 рилликов",
+    "price": 400,
+    "image": "moder.svg",
+    "tag": "STAFF",
+    "category": "privilege"
+  },
+  {
+    "id": "65979",
+    "name": "GHOUL",
+    "subtitle": "+ 3000 рилликов",
+    "price": 299,
+    "image": "ghoul.svg",
+    "tag": "POPULAR",
+    "category": "privilege"
+  },
+  {
+    "id": "65978",
+    "name": "PEREDOZ",
+    "subtitle": "+ 2500 рилликов",
+    "price": 230,
+    "image": "peredoz.svg",
+    "tag": "SPECIAL",
+    "category": "privilege"
+  },
+  {
+    "id": "65977",
+    "name": "STAR",
+    "subtitle": "+ 2000 рилликов",
+    "price": 180,
+    "image": "star.svg",
+    "tag": "RARE",
+    "category": "privilege"
+  },
+  {
+    "id": "65976",
+    "name": "GHOST",
+    "subtitle": "+ 1500 рилликов",
+    "price": 120,
+    "image": "ghost.svg",
+    "tag": "LIGHT",
+    "category": "privilege"
+  },
+  {
+    "id": "65975",
+    "name": "PEGAS",
+    "subtitle": "+ 1000 рилликов",
+    "price": 86,
+    "image": "pegas.svg",
+    "tag": "MYTHIC",
+    "category": "privilege"
+  },
+  {
+    "id": "65974",
+    "name": "GOD",
+    "subtitle": "+ 500 рилликов",
+    "price": 50,
+    "image": "god.svg",
+    "tag": "CLASSIC",
+    "category": "privilege"
+  },
+  {
+    "id": "66000",
+    "name": "Кейс с китами",
+    "subtitle": "Случайный кит",
+    "price": 79,
+    "image": "case.svg",
+    "tag": "KIT",
+    "category": "case"
+  },
+  {
+    "id": "66001",
+    "name": "Кейс с донат вещами",
+    "subtitle": "Случайная донат-вещь",
+    "price": 99,
+    "image": "case.svg",
+    "tag": "ITEMS",
+    "category": "case"
+  },
+  {
+    "id": "66002",
+    "name": "Кейс с рилликами",
+    "subtitle": "Награда в рилликах",
+    "price": 59,
+    "image": "case.svg",
+    "tag": "RLL",
+    "category": "case"
+  },
+  {
+    "id": "66003",
+    "name": "Кейс с донатом",
+    "subtitle": "Случайный донат",
+    "price": 149,
+    "image": "case.svg",
+    "tag": "DONATE",
+    "category": "case"
+  },
+  {
+    "id": "66004",
+    "name": "Кейс с супер донатом",
+    "subtitle": "Кейс с ценными донат-наградами",
+    "price": 299,
+    "image": "case.svg",
+    "tag": "SUPER",
+    "category": "case"
+  },
+  {
+    "id": "66005",
+    "name": "Легендарный кейс",
+    "subtitle": "Особые редкие награды",
+    "price": 399,
+    "image": "case.svg",
+    "tag": "LEGEND",
+    "category": "case"
+  },
+  {
+    "id": "66006",
+    "name": "Кейс всё или ничего",
+    "subtitle": "Рискованный набор случайных наград",
+    "price": 199,
+    "image": "case.svg",
+    "tag": "ALL IN",
+    "category": "case"
+  },
+  {
+    "id": "66007",
+    "name": "Кейс с валютой",
+    "subtitle": "Случайное количество игровой валюты",
+    "price": 49,
+    "image": "case.svg",
+    "tag": "CURRENCY",
+    "category": "case"
+  },
+  {
+    "id": "66008",
+    "name": "Кейс Dmoder или Dadmin",
+    "subtitle": "Один из двух привилегированных рангов",
+    "price": 599,
+    "image": "case.svg",
+    "tag": "STAFF",
+    "category": "case"
+  },
+  {
+    "id": "66009",
+    "name": "Размут",
+    "subtitle": "Снятие мута после проверки заявки",
+    "price": 99,
+    "image": "service.svg",
+    "tag": "UNMUTE",
+    "category": "service"
+  },
+  {
+    "id": "66010",
+    "name": "Разбан",
+    "subtitle": "Подача заявки на снятие блокировки",
+    "price": 199,
+    "image": "service.svg",
+    "tag": "UNBAN",
+    "category": "service"
+  }
+]
