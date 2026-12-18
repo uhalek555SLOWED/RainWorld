@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="RainWorld — Minecraft-сервер. Магазин, привилегии, риллики и информация проекта.">
+  <title>RainWorld — официальный сайт</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css"><link rel="stylesheet" href="assets/css/store.css"><link rel="stylesheet" href="assets/css/mobile.css"><link rel="stylesheet" href="assets/css/redesign.css">
+</head>
+<body>
+<div class="announcement"><span class="live-dot"></span> RAINWORLD NETWORK <span class="announcement-divider">•</span> ТВОЯ ИГРА — ТВОЯ ИСТОРИЯ <a href="#shop">Открыть магазин →</a></div>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="RainWorld — главная"><b>R<span>W</span></b><strong>RAINWORLD<small>MINECRAFT NETWORK</small></strong></a>
+  <nav class="main-nav" aria-label="Основная навигация">
+    <a class="active" href="index.html">Главная</a><a href="#shop">Магазин</a><a href="pages/rules.html">Правила</a><a href="pages/anydesk.html">AnyDesk</a><a href="pages/blacklist.html">ЧСП</a>
+  </nav>
+  <div class="header-actions">
+    <button class="snow-toggle" id="snowToggle" type="button" aria-pressed="true" title="Включить или выключить снег">❄ <span>Снег</span></button>
+    <button class="auth-button auth-login" data-open-auth="login" type="button">Войти</button>
+    <button class="auth-button auth-register" data-open-auth="register" type="button">Регистрация</button>
+  </div>
+</header>
+<main>
+<section class="hero-shell">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="eyebrow-line"></span> MINECRAFT NETWORK <span class="eyebrow-pill">OFFICIAL</span></div>
+    <h1>Твой мир.<br><span>Твои правила.</span></h1>
+    <p class="hero-description">Добро пожаловать в RainWorld — пространство для игры, развития и новых знакомств. Выбирай привилегии, пополняй баланс и открывай больше возможностей.</p>
+    <div class="hero-actions"><a class="primary-button" href="#shop">Перейти в магазин <span>↗</span></a><button class="secondary-button" id="copyIp" type="button">Скопировать IP <span>▣</span></button></div>
+    <div class="hero-trust"><span><i></i> Проект развивается</span><span>Java / Bedrock — уточняй доступность</span></div>
+  </div>
+  <div class="hero-visual">
+    <div class="visual-top"><span>RAINWORLD / WORLD 01</span><span class="visual-status"><i></i> ONLINE CONCEPT</span></div>
+    <div class="visual-art"><div class="orb"></div><div class="peak peak-back"></div><div class="peak peak-mid"></div><div class="peak peak-front"></div><div class="snow-ground"></div><div class="visual-caption"><small>EXPLORE • PLAY • CREATE</small><b>YOUR WORLD<br>STARTS HERE.</b></div></div>
+    <div class="visual-bottom"><span>ОТКРОЙ СВОЮ ИСТОРИЮ</span><span>RW NETWORK — 2026</span></div>
+  </div>
+  <div class="hero-bottom-note"><span>01 — ДОБРО ПОЖАЛОВАТЬ В RAINWORLD</span><a href="#about">Узнать больше ↓</a></div>
+</section>
+
+<section class="quick-strip" aria-label="Преимущества">
+  <div><b>01</b><span><strong>Магазин проекта</strong><small>Привилегии и риллики</small></span></div>
+  <div><b>02</b><span><strong>Информация</strong><small>Правила и полезные разделы</small></span></div>
+  <div><b>03</b><span><strong>Сообщество</strong><small>Новости и общение</small></span></div>
+  <div><b>04</b><span><strong>Поддержка</strong><small>Связь через Discord</small></span></div>
+</section>
+
+<section class="section shop-section" id="shop">
+  <div class="section-heading"><div><div class="eyebrow">01 / STORE CATALOG</div><h2>Магазин <span>RainWorld</span></h2><p>Выбери привилегию или пополни баланс рилликов.</p></div><div class="catalog-count"><strong>09</strong><span>ПОЗИЦИЙ<br>В КАТАЛОГЕ</span></div></div>
+  <div class="toolbar"><div class="filter-group"><button class="filter active" data-filter="all">Все товары</button><button class="filter" data-filter="privilege">Привилегии</button><button class="filter" data-filter="currency">Риллики</button><button class="filter" data-filter="case">Кейсы</button>
+<button class="filter" data-filter="service">Услуги</button></div><label class="search-box"><span>⌕</span><input id="search" placeholder="Поиск товаров..." aria-label="Поиск товаров"></label></div>
+  <div class="grid" id="grid">Загрузка каталога...</div>
+</section>
+
+<section class="section balance-section">
+  <div class="balance-intro"><div class="eyebrow">02 / CUSTOM TOP-UP</div><h2>Пополни баланс<br><span>на свою сумму.</span></h2><p>Укажи необходимое количество рилликов. Калькулятор автоматически рассчитает стоимость.</p><div class="balance-note"><span>✓</span> Прозрачный курс без скрытых комиссий</div></div>
+  <div class="calc"><div class="calc-main"><small class="field-label">КОЛИЧЕСТВО РИЛЛИКОВ</small><div class="big"><b id="rvalue">1 000</b> <small>RLL</small></div><input id="slider" type="range" min="10" max="500000" value="1000"><div class="ends"><span>10 RLL</span><span>500 000 RLL</span></div><div class="quick"><button data-v="100">100</button><button data-v="500">500</button><button data-v="1000">1 000</button><button data-v="5000">5 000</button><button data-v="10000">10 000</button><button data-v="50000">50 000</button></div></div><div class="total"><small class="field-label">ИТОГО К ОПЛАТЕ</small><p class="rate">1 RLL = 0,20 ₽</p><div class="price"><b id="rprice">200</b> ₽</div><p>Стоимость обновляется автоматически.</p><button id="checkout" type="button">Продолжить <span>↗</span></button><small class="hint">Демонстрационный режим — платёжная система пока не подключена.</small></div></div>
+</section>
+
+<section class="section about-section" id="about">
+  <div class="section-heading"><div><div class="eyebrow">03 / WHY RAINWORLD</div><h2>Не просто сервер.<br><span>Целый мир.</span></h2></div><p class="heading-aside">Мы создаём место, куда хочется возвращаться — вместе с друзьями, за новыми впечатлениями и собственными достижениями.</p></div>
+  <div class="features">
+    <article><span class="feature-number">01</span><div class="feature-icon">✧</div><h3>Своя атмосфера</h3><p>Продуманный игровой мир, знакомые механики и собственный характер проекта.</p></article>
+    <article><span class="feature-number">02</span><div class="feature-icon">↗</div><h3>Развитие игрока</h3><p>Открывай новые возможности, развивайся и создавай собственный путь.</p></article>
+    <article><span class="feature-number">03</span><div class="feature-icon">◎</div><h3>Сообщество</h3><p>Играй вместе с друзьями и участвуй в жизни сообщества RainWorld.</p></article>
+    <article><span class="feature-number">04</span><div class="feature-icon">◇</div><h3>Всё под рукой</h3><p>Магазин, правила, важная информация и контакты собраны на одном сайте.</p></article>
+  </div>
+</section>
+
+<section class="server-panel">
+  <div><div class="eyebrow">04 / JOIN THE WORLD</div><h2>Готов присоединиться?</h2><p>Сохрани адрес сервера и следи за новостями проекта.</p></div>
+  <div class="server-connect"><div><small>АДРЕС СЕРВЕРА</small><strong>play.rainworld.ru</strong></div><button id="copyIpBottom" type="button">Копировать IP <span>▣</span></button></div>
+</section>
+
+<section class="section info-section">
+  <div class="section-heading"><div><div class="eyebrow">05 / INFORMATION</div><h2>Полезные <span>разделы.</span></h2></div></div>
+  <div class="info-links">
+    <a href="pages/rules.html"><span class="info-icon">§</span><span><b>Правила сервера</b><small>Основные положения и порядок игры</small></span><i>↗</i></a>
+    <a href="pages/blacklist.html"><span class="info-icon">!</span><span><b>Основания для ЧСП</b><small>Список причин и условий</small></span><i>↗</i></a>
+    <a href="pages/anydesk.html"><span class="info-icon">⌘</span><span><b>Информация о проверках</b><small>Безопасность и памятка AnyDesk</small></span><i>↗</i></a>
+    
+  </div>
+</section>
+</main>
+<footer class="site-footer"><a class="brand" href="index.html"><b>R<span>W</span></b><strong>RAINWORLD<small>MINECRAFT NETWORK</small></strong></a><div class="footer-social"><a href="https://discord.gg/766bEJDj8" target="_blank" rel="noopener">Discord</a><a href="https://t.me/rainworld3" target="_blank" rel="noopener">Telegram</a><a href="https://www.tiktok.com/@tygikopvp" target="_blank" rel="noopener">TikTok</a></div><small>© 2026 RAINWORLD. ВСЕ ПРАВА ЗАЩИЩЕНЫ.</small><a class="footer-up" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">Наверх ↑</a></footer>
+
+<div class="modal-backdrop" id="authModal" aria-hidden="true">
+  <section class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+    <button class="modal-close" id="closeAuth" aria-label="Закрыть" type="button">×</button>
+    <div class="auth-brand">RW</div><div class="eyebrow">RAINWORLD ACCOUNT</div><h2 id="authTitle">Добро пожаловать</h2><p class="auth-subtitle" id="authSubtitle">Войди, чтобы продолжить.</p>
+    <div class="auth-tabs"><button type="button" class="auth-tab active" data-auth-tab="login">Войти</button><button type="button" class="auth-tab" data-auth-tab="register">Регистрация</button></div>
+    <form id="authForm">
+      <label id="nameField" class="form-field hidden">Игровой ник<input type="text" name="nickname" placeholder="Твой ник в Minecraft" autocomplete="nickname"></label>
+      <label class="form-field">Электронная почта<input type="email" name="email" placeholder="name@example.com" autocomplete="email" required></label>
+      <label class="form-field">Пароль<input type="password" name="password" placeholder="Не менее 8 символов" minlength="8" autocomplete="current-password" required></label>
+      <button class="primary-button auth-submit" type="submit" id="authSubmit">Войти в аккаунт <span>↗</span></button>
+    </form>
+    <p class="auth-disclaimer">Личный кабинет пока находится в разработке. Форма демонстрационная: данные не отправляются и не сохраняются.</p>
+  </section>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/catalog.js"></script><script src="assets/js/calculator.js"></script><script src="assets/js/site.js"></script><script src="assets/js/snow.js"></script>
+</body></html>

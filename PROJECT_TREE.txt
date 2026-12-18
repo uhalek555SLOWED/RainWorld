@@ -1,0 +1,1 @@
+index.html\nassets/css/{base,store,mobile}.css\nassets/js/{catalog,calculator,site}.js\nassets/data/products.json\nassets/images/*.svg\npages/rules.html\nREADME.txt\n
