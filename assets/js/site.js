@@ -1,8 +1,45 @@
 
-window.rwToast=m=>{const t=document.getElementById("toast");if(!t)return;t.textContent=m;t.classList.add("show");clearTimeout(window.rwTimer);window.rwTimer=setTimeout(()=>t.classList.remove("show"),3200)};
-async function copyServerIp(){try{await navigator.clipboard.writeText("play.rainworld.ru");rwToast("IP скопирован: play.rainworld.ru")}catch{rwToast("Адрес сервера: play.rainworld.ru")}}
-document.getElementById("copyIp")?.addEventListener("click",copyServerIp);document.getElementById("copyIpBottom")?.addEventListener("click",copyServerIp);
-(()=>{const modal=document.getElementById("authModal");if(!modal)return;const title=document.getElementById("authTitle"),subtitle=document.getElementById("authSubtitle"),name=document.getElementById("nameField"),submit=document.getElementById("authSubmit"),pass=document.querySelector('[name="password"]'),form=document.getElementById("authForm");let mode="login";
-function setMode(next){mode=next;const reg=mode==="register";title.textContent=reg?"Создать аккаунт":"Добро пожаловать";subtitle.textContent=reg?"Заполни данные для регистрации.":"Войди, чтобы продолжить.";name.classList.toggle("hidden",!reg);name.querySelector("input").required=reg;pass.autocomplete=reg?"new-password":"current-password";submit.innerHTML=reg?'Зарегистрироваться <span>↗</span>':'Войти в аккаунт <span>↗</span>';document.querySelectorAll("[data-auth-tab]").forEach(b=>b.classList.toggle("active",b.dataset.authTab===mode))}
-function open(next){setMode(next);modal.classList.add("open");modal.setAttribute("aria-hidden","false");document.body.style.overflow="hidden"}function close(){modal.classList.remove("open");modal.setAttribute("aria-hidden","true");document.body.style.overflow=""}
-document.querySelectorAll("[data-open-auth]").forEach(b=>b.addEventListener("click",()=>open(b.dataset.openAuth)));document.querySelectorAll("[data-auth-tab]").forEach(b=>b.addEventListener("click",()=>setMode(b.dataset.authTab)));document.getElementById("closeAuth").addEventListener("click",close);modal.addEventListener("click",e=>{if(e.target===modal)close()});document.addEventListener("keydown",e=>{if(e.key==="Escape")close()});form.addEventListener("submit",e=>{e.preventDefault();rwToast("Личный кабинет ещё не подключён. Данные не отправлены.");form.reset();close()})})();
+// RAINWORLD — GLOBAL CURRENCY SYSTEM
+(() => {
+  const currencySelect = document.getElementById("currencySelect");
+  if (!currencySelect) return;
+
+  // Курсы условные — перед запуском оплаты их нужно проверить.
+  const rates = {
+    RUB: 1,
+    EUR: 0.010,
+    USD: 0.011
+  };
+
+  const symbols = {
+    RUB: "₽",
+    EUR: "€",
+    USD: "$"
+  };
+
+  function updatePrices() {
+    const currency = currencySelect.value;
+    const rate = rates[currency];
+
+    document.querySelectorAll("[data-rub]").forEach(element => {
+      const rubPrice = Number(element.dataset.rub);
+
+      if (!Number.isFinite(rubPrice)) return;
+
+      const converted = rubPrice * rate;
+
+      element.textContent =
+        `${new Intl.NumberFormat("ru-RU", {
+          minimumFractionDigits: currency === "RUB" ? 0 : 2,
+          maximumFractionDigits: 2
+        }).format(converted)} ${symbols[currency]}`;
+    });
+
+    document.querySelectorAll("[data-currency-label]").forEach(element => {
+      element.textContent = currency;
+    });
+  }
+
+  currencySelect.addEventListener("change", updatePrices);
+  updatePrices();
+})();
