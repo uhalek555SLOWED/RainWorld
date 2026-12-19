@@ -42,4 +42,56 @@
 
   currencySelect.addEventListener("change", updatePrices);
   updatePrices();
+  
+(() => {
+  const currencySelect = document.getElementById("currencySelect");
+
+  if (!currencySelect) return;
+
+  // Условные курсы для отображения.
+  const rates = {
+    RUB: 1,
+    EUR: 0.010,
+    USD: 0.011
+  };
+
+  const symbols = {
+    RUB: "₽",
+    EUR: "€",
+    USD: "$"
+  };
+
+  function updatePrices() {
+    const currency = currencySelect.value;
+    const rate = rates[currency];
+
+    document.querySelectorAll("[data-rub]").forEach(element => {
+      const price = Number(element.dataset.rub);
+
+      if (!Number.isFinite(price)) return;
+
+      element.textContent =
+        new Intl.NumberFormat("ru-RU", {
+          minimumFractionDigits: currency === "RUB" ? 0 : 2,
+          maximumFractionDigits: 2
+        }).format(price * rate) + " " + symbols[currency];
+    });
+
+    document.querySelectorAll(".product-price").forEach(element => {
+      const price = Number(element.dataset.rub);
+
+      if (!Number.isFinite(price)) return;
+
+      element.textContent =
+        new Intl.NumberFormat("ru-RU", {
+          minimumFractionDigits: currency === "RUB" ? 0 : 2,
+          maximumFractionDigits: 2
+        }).format(price * rate) + " " + symbols[currency];
+    });
+  }
+
+  currencySelect.addEventListener("change", updatePrices);
+  updatePrices();
+})();
+
 })();
