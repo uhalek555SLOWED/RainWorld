@@ -9,15 +9,6 @@
     "category": "privilege"
   },
   {
-  "id": "65982",
-  "name": "CHAOS",
-  "subtitle": "+ 3500 рилликов",
-  "price": 380,
-  "image": "moder.svg",
-  "tag": "CHAOS",
-  "category": "privilege"
-  },
-  {
     "id": "65980",
     "name": "D.MODER",
     "subtitle": "+ 4000 рилликов",
@@ -25,6 +16,15 @@
     "image": "moder.svg",
     "tag": "STAFF",
     "category": "privilege"
+  },
+  {
+  "id": "65982",
+  "name": "CHAOS",
+  "subtitle": "+ 3500 рилликов",
+  "price": 380,
+  "image": "moder.svg",
+  "tag": "CHAOS",
+  "category": "privilege"
   },
   {
     "id": "65979",
