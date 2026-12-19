@@ -9,6 +9,15 @@
     "category": "privilege"
   },
   {
+  "id": "65982",
+  "name": "CHAOS",
+  "subtitle": "+ 3500 рилликов",
+  "price": 380,
+  "image": "chaos.svg",
+  "tag": "CHAOS",
+  "category": "privilege"
+}
+  {
     "id": "65980",
     "name": "D.MODER",
     "subtitle": "+ 4000 рилликов",
